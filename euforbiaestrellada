@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Euforbia Estrellada</title>
+
+<style>
+body{font-family:Arial;margin:0;background:#f4f4ef}
+
+.container{
+    padding:15px;
+    max-width:900px;
+    margin:auto;
+}
+
+h1{text-align:center;color:#2e5d3b}
+
+img.foto{
+    width:50%;
+    display:block;
+    margin:15px auto;
+    border-radius:10px;
+}
+
+.card{
+    background:white;
+    padding:10px;
+    margin:10px 0;
+    border-radius:10px;
+}
+
+@media (max-width: 600px) {
+.bloque-escudo{
+position:static !important;
+transform:none !important;
+margin-bottom:10px;
+}
+.logo-turistico{
+margin-top:10px;
+height:40px;
+}
+header{
+padding:15px 10px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header style="background:#2e5d3b; color:white; padding:25px 10px; position:relative; text-align:center;">
+
+<div class="bloque-escudo" style="position:absolute; left:10px; top:50%; transform:translateY(-50%); text-align:center;">
+<img src="escudo.png_page-0001.jpg" style="height:60px;">
+<div style="font-size:13px;">Ayuntamiento de Senés</div>
+</div>
+
+<div style="font-size:22px; font-weight:bold; margin-bottom:10px;">
+JARDÍN BOTÁNICO ECOSOSTENIBLE DE ESPECIES XERÓFITAS
+</div>
+
+<img class="logo-turistico" src="Senés-enamora.png" style="height:45px;">
+
+</header>
+
+<div class="container">
+
+<h1>EUFORBIA ESTRELLADA</h1>
+<p style="text-align:center;"><em>Euphorbia stellata Willd.</em></p>
+
+<img class="foto" src="imagen_euforbiaestrellada.webp">
+
+<div class="card">
+<h2>Descripción</h2>
+<p>
+La Euforbia Estrellada (<em>Euphorbia stellata</em>) es una pequeña planta suculenta de la familia Euphorbiaceae, originaria de Sudáfrica. Su característica más llamativa es su tallo principal engrosado y subterráneo, que funciona como una reserva de agua y nutrientes. De esta base nace una corona de ramas carnosas que se extienden radialmente sobre el suelo.
+</p>
+<p>
+Las ramas son generalmente aplanadas o ligeramente angulosas, de color verde con manchas o matices púrpuras. Sus bordes presentan pequeñas protuberancias y espinas cortas. Las hojas son diminutas y de vida breve, por lo que la planta conserva durante gran parte del año un aspecto prácticamente desnudo.
+</p>
+<p>
+Sus flores son muy pequeñas y se agrupan en estructuras características de las euforbias llamadas ciatios. Pueden presentar glándulas de tonos rojizos, amarillos o verdosos. A pesar de su reducido tamaño, la disposición radial de sus ramas le proporciona una apariencia semejante a una estrella.
+</p>
+</div>
+
+<div class="card">
+<h2>Características</h2>
+<ul>
+<li><strong>Tipo:</strong> Planta suculenta enana y perenne</li>
+<li><strong>Familia:</strong> Euphorbiaceae</li>
+<li><strong>Porte:</strong> Bajo, con ramas extendidas radialmente desde una base subterránea</li>
+<li><strong>Altura:</strong> Aproximadamente entre 2 y 15 cm</li>
+<li><strong>Tallo principal:</strong> Engrosado, tuberoso y generalmente enterrado</li>
+<li><strong>Ramas:</strong> Carnosas, extendidas y de forma aplanada o ligeramente angulosa</li>
+<li><strong>Color:</strong> Verde, a menudo con manchas o matices púrpuras</li>
+<li><strong>Espinas:</strong> Pequeñas, situadas en los márgenes de las ramas, de unos 2 a 4 mm</li>
+<li><strong>Hojas:</strong> Muy diminutas, de aproximadamente 1 a 2 mm, y de corta duración</li>
+<li><strong>Flores:</strong> Muy pequeñas, agrupadas en ciatios, con glándulas de tonos rojizos, amarillos o verdosos</li>
+<li><strong>Frutos:</strong> Cápsulas pequeñas, de tres lóbulos, que contienen las semillas</li>
+<li><strong>Látex:</strong> Blanco, característico del género Euphorbia e irritante</li>
+<li><strong>Resistencia:</strong> Adaptada a ambientes secos y a periodos de escasez de agua</li>
+<li><strong>Exposición:</strong> Muy luminosa, con sol suave o luz intensa según las condiciones de cultivo</li>
+<li><strong>Suelo:</strong> Mineral, pedregoso y con excelente drenaje</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Hábitat geográfico</h2>
+<p>
+La Euforbia Estrellada es originaria de Sudáfrica, concretamente de la provincia del Cabo Oriental y zonas del sur y centro-sur del país. Su distribución natural se encuentra relativamente localizada, en comparación con otras especies del género.
+</p>
+<p>
+Crece en terrenos abiertos y pedregosos, especialmente en llanuras con grava y pequeños espacios despejados entre matorrales densos. También aparece en zonas de vegetación conocida como matorral de Albany, donde el suelo puede ser rocoso y las precipitaciones son estacionales.
+</p>
+<p>
+Su tallo subterráneo le permite almacenar agua y permanecer protegido frente a las condiciones ambientales más exigentes. Las ramas se extienden sobre la superficie del terreno, aprovechando los espacios abiertos para recibir luz solar.
+</p>
+</div>
+
+<div class="card">
+<h2>Propiedades</h2>
+<p>
+Su principal valor es ornamental y botánico. Es muy apreciada en colecciones de plantas suculentas por su forma original, su base engrosada y sus ramas dispuestas como los radios de una estrella. Resulta especialmente interesante para jardines xerófitos y colecciones especializadas.
+</p>
+<p>
+El tallo subterráneo actúa como una reserva de agua y nutrientes, lo que permite a la planta soportar periodos de sequía. Para su cultivo necesita un sustrato muy drenante, preferiblemente con abundante material mineral, y riegos moderados durante el periodo de crecimiento. Es importante evitar el exceso de humedad, especialmente alrededor de la base subterránea.
+</p>
+<p>
+Como otras especies del género <em>Euphorbia</em>, produce un látex blanco cuando sus tejidos se dañan. Este líquido puede provocar irritación en la piel y lesiones importantes si entra en contacto con los ojos. No debe ingerirse ni utilizarse como remedio casero. Se recomienda manipularla con guantes y evitar cualquier contacto con su savia.
+</p>
+</div>
+
+<div class="card">
+<h2>Simbolismo</h2>
+<p>
+Por su capacidad para almacenar agua bajo tierra y desarrollar ramas que se extienden sobre terrenos difíciles, la Euforbia Estrellada puede asociarse simbólicamente con la resistencia, la adaptación y la perseverancia.
+</p>
+<p>
+Su forma radial recuerda a una estrella y puede representar la expansión, la orientación y la armonía. Aunque es una planta pequeña, su estructura resulta sorprendente y demuestra que la belleza de la naturaleza no depende necesariamente del tamaño.
+</p>
+</div>
+
+<div class="card">
+<h2>Época de floración</h2>
+<p>
+La época de floración puede variar según la zona de cultivo y las condiciones ambientales. En su área natural se han registrado floraciones durante la primavera austral, especialmente entre septiembre y diciembre.
+</p>
+<p>
+Las flores son diminutas y aparecen agrupadas en ciatios, unas estructuras propias de las euforbias que reúnen las flores masculinas y femeninas. Sus glándulas florales pueden mostrar tonos rojizos, amarillos o verdosos.
+</p>
+<p>
+Tras la floración se forman pequeños frutos en forma de cápsula, generalmente con tres lóbulos. Cuando maduran, liberan las semillas que permiten la reproducción de la especie.
+</p>
+</div>
+
+<div class="card">
+<h2>Curiosidades</h2>
+<p>
+Su nombre científico <em>stellata</em> procede del latín y significa «estrellada». Hace referencia a la disposición radial de sus ramas, que se extienden desde el centro de la planta como los radios de una estrella.
+</p>
+<p>
+A diferencia de muchas plantas suculentas que desarrollan un tallo visible sobre el suelo, esta especie posee una base engrosada y subterránea que puede quedar casi completamente oculta. Esta estructura recibe el nombre de cáudice y funciona como reserva de agua.
+</p>
+<p>
+Aunque parece una pequeña planta extendida sobre el terreno, sus ramas pueden alcanzar una longitud considerable en relación con su escasa altura. Su aspecto recuerda al de otras euforbias conocidas como «cabezas de medusa», debido a la disposición de sus tallos.
+</p>
+<p>
+No es un cactus, aunque su aspecto suculento y sus pequeñas espinas puedan llevar a confundirla con ellos. Pertenece a la familia Euphorbiaceae y presenta las estructuras florales características de este grupo.
+</p>
+<p>
+Su crecimiento compacto y su forma poco habitual la convierten en una especie muy apreciada por los aficionados a las plantas suculentas y las colecciones botánicas.
+</p>
+</div>
+
+</div>
+
+</body>
+</html>
