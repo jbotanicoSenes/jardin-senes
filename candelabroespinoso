@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Candelabro Espinoso</title>
+
+<style>
+body{font-family:Arial;margin:0;background:#f4f4ef}
+
+.container{
+    padding:15px;
+    max-width:900px;
+    margin:auto;
+}
+
+h1{text-align:center;color:#2e5d3b}
+
+img.foto{
+    width:50%;
+    display:block;
+    margin:15px auto;
+    border-radius:10px;
+}
+
+.card{
+    background:white;
+    padding:10px;
+    margin:10px 0;
+    border-radius:10px;
+}
+
+@media (max-width: 600px) {
+.bloque-escudo{
+position:static !important;
+transform:none !important;
+margin-bottom:10px;
+}
+.logo-turistico{
+margin-top:10px;
+height:40px;
+}
+header{
+padding:15px 10px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header style="background:#2e5d3b; color:white; padding:25px 10px; position:relative; text-align:center;">
+
+<div class="bloque-escudo" style="position:absolute; left:10px; top:50%; transform:translateY(-50%); text-align:center;">
+<img src="escudo.png_page-0001.jpg" style="height:60px;">
+<div style="font-size:13px;">Ayuntamiento de Senés</div>
+</div>
+
+<div style="font-size:22px; font-weight:bold; margin-bottom:10px;">
+JARDÍN BOTÁNICO ECOSOSTENIBLE DE ESPECIES XERÓFITAS
+</div>
+
+<img class="logo-turistico" src="Senés-enamora.png" style="height:45px;">
+
+</header>
+
+<div class="container">
+
+<h1>CANDELABRO ESPINOSO</h1>
+<p style="text-align:center;"><em>Euphorbia candelabrum L.</em></p>
+
+<img class="foto" src="imagen_candelabro_espinoso.jpg">
+
+<div class="card">
+<h2>Descripción</h2>
+<p>
+El Candelabro Espinoso (<em>Euphorbia candelabrum</em>) es una planta suculenta de porte arbóreo perteneciente a la familia Euphorbiaceae. Presenta un tronco grueso y leñoso del que nacen numerosas ramas verticales y ascendentes, que se dividen repetidamente hasta formar una copa amplia con aspecto de candelabro.
+</p>
+<p>
+Sus ramas son carnosas, de color verde o verde grisáceo, y suelen presentar entre tres y cinco costillas o bordes longitudinales provistos de pequeñas espinas. A diferencia de los cactus verdaderos, no pertenece a la familia Cactaceae, aunque su aspecto puede recordar al de un cactus columnar.
+</p>
+<p>
+Una de sus características más importantes es la presencia de un látex blanco que sale cuando se corta o se daña alguna parte de la planta. Este líquido es irritante y tóxico, por lo que debe evitarse cualquier contacto con la piel y, especialmente, con los ojos.
+</p>
+</div>
+
+<div class="card">
+<h2>Características</h2>
+<ul>
+<li><strong>Tipo:</strong> Planta suculenta arbórea y perenne</li>
+<li><strong>Familia:</strong> Euphorbiaceae</li>
+<li><strong>Porte:</strong> Árbol ramificado, con copa amplia en forma de candelabro</li>
+<li><strong>Altura:</strong> Puede alcanzar aproximadamente entre 10 y 15 metros, y en condiciones favorables llegar a tamaños mayores</li>
+<li><strong>Tronco:</strong> Grueso, leñoso y de corteza grisácea</li>
+<li><strong>Ramas:</strong> Carnosas, erectas y muy ramificadas, de color verde o verde grisáceo</li>
+<li><strong>Costillas:</strong> Generalmente entre 3 y 5 por rama</li>
+<li><strong>Espinas:</strong> Pequeñas, rígidas y dispuestas por pares a lo largo de los bordes de las ramas</li>
+<li><strong>Hojas:</strong> Muy pequeñas y temporales; aparecen principalmente en los brotes jóvenes y caen pronto</li>
+<li><strong>Látex:</strong> Blanco, abundante, irritante y tóxico</li>
+<li><strong>Flores:</strong> Pequeñas, carnosas y de tonos amarillo verdosos, agrupadas cerca de los extremos de las ramas</li>
+<li><strong>Frutos:</strong> Cápsulas pequeñas, generalmente con tres lóbulos, que contienen las semillas</li>
+<li><strong>Resistencia:</strong> Muy adaptada a la sequía y a los ambientes cálidos</li>
+<li><strong>Exposición:</strong> Soleada, con temperaturas cálidas y protección frente a las heladas prolongadas</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Hábitat geográfico</h2>
+<p>
+El Candelabro Espinoso (<em>Euphorbia candelabrum</em>) es originario del continente africano. Se encuentra en distintas regiones del este y centro de África, donde aparece en países como Etiopía, Kenia, Uganda, Sudán, Somalia y otras zonas del África oriental y central.
+</p>
+<p>
+Habita principalmente en regiones tropicales secas y semiáridas, en bosques abiertos, matorrales, laderas rocosas y terrenos pedregosos. Puede crecer en suelos variados, siempre que tengan un drenaje adecuado y no permanezcan encharcados.
+</p>
+<p>
+Su estructura ramificada y sus tallos carnosos le permiten almacenar agua y soportar largos periodos de sequía. En su ambiente natural puede formar parte del paisaje de sabanas y zonas de vegetación abierta, donde destaca por su gran tamaño y su característica silueta.
+</p>
+</div>
+
+<div class="card">
+<h2>Propiedades</h2>
+<p>
+Su principal valor en jardinería es ornamental y botánico. Se cultiva en jardines de clima cálido, colecciones de plantas suculentas y espacios xerófitos por su porte arbóreo, su ramificación en forma de candelabro y su aspecto escultórico.
+</p>
+<p>
+Sus tallos carnosos realizan la fotosíntesis y almacenan agua, lo que permite a la planta sobrevivir en ambientes con precipitaciones escasas. Para su cultivo necesita una ubicación muy luminosa, un sustrato poroso y bien drenado y riegos moderados, evitando siempre el encharcamiento.
+</p>
+<p>
+Es muy importante tener precaución con su látex blanco. Es irritante y tóxico, puede provocar lesiones en la piel y daños graves si entra en contacto con los ojos. No debe ingerirse ni utilizarse como remedio casero. Si se manipula o poda, es imprescindible utilizar guantes y protección ocular, evitando el contacto con el líquido que desprende.
+</p>
+</div>
+
+<div class="card">
+<h2>Simbolismo</h2>
+<p>
+Por su capacidad para crecer en ambientes secos y soportar condiciones difíciles, el Candelabro Espinoso puede asociarse simbólicamente con la resistencia, la fortaleza y la adaptación.
+</p>
+<p>
+Su forma ramificada, que se eleva y se extiende hacia el cielo, puede representar el crecimiento, la expansión y la perseverancia. Su silueta recuerda a un candelabro natural, por lo que también puede evocar la luz y la fuerza de la naturaleza.
+</p>
+<p>
+Su capacidad para almacenar agua y conservar sus recursos en ambientes exigentes simboliza la supervivencia y el equilibrio necesario para vivir en condiciones extremas.
+</p>
+</div>
+
+<div class="card">
+<h2>Época de floración</h2>
+<p>
+La floración puede variar según la región y las condiciones climáticas. En su área natural se produce principalmente durante los periodos favorables de crecimiento, que suelen coincidir con las estaciones más cálidas y húmedas.
+</p>
+<p>
+Las flores son pequeñas y poco llamativas en comparación con el tamaño de la planta. Aparecen agrupadas cerca de los extremos de las ramas y presentan tonos amarillo verdosos. Como ocurre en otras especies del género <em>Euphorbia</em>, sus estructuras florales se denominan ciatios y tienen una organización muy particular.
+</p>
+<p>
+Tras la floración se forman pequeños frutos en forma de cápsula, normalmente divididos en tres partes. Cuando maduran, pueden abrirse y liberar las semillas que permiten la reproducción de la especie.
+</p>
+</div>
+
+<div class="card">
+<h2>Curiosidades</h2>
+<p>
+Su nombre común, Candelabro Espinoso, hace referencia a la forma de sus ramas, que se elevan y se dividen repetidamente como los brazos de un candelabro. Esta estructura puede alcanzar dimensiones sorprendentes en ejemplares adultos.
+</p>
+<p>
+Aunque parece un cactus, pertenece a la familia Euphorbiaceae y no a la familia Cactaceae. Es un ejemplo de evolución convergente: plantas de familias diferentes han desarrollado formas parecidas para adaptarse a ambientes secos.
+</p>
+<p>
+Una de sus particularidades es que las ramas adultas realizan gran parte de la fotosíntesis, mientras que las hojas son muy pequeñas y de duración limitada. De esta manera, la planta reduce la superficie por la que podría perder agua.
+</p>
+<p>
+El látex blanco que desprende al romperse forma parte de su sistema de defensa natural. Puede resultar peligroso para las personas y los animales, por lo que nunca debe tocarse ni acercarse a los ojos.
+</p>
+<p>
+Su aspecto recuerda a un árbol formado por numerosos brazos verdes, lo que la convierte en una de las euforbias arbóreas más reconocibles de los paisajes africanos.
+</p>
+</div>
+
+</div>
+
+</body>
+</html>
